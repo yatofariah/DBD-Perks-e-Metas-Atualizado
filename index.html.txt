@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DbD Meta Hub 2026</title>
+    <style>
+        :root {
+            --blood-red: #9e1a1a;
+            --dark-gray: #0f0f0f;
+            --card-bg: #1a1a1a;
+            --text-gold: #c5a059;
+            --text-white: #cfcfcf;
+            --gen-yellow: #f1c40f;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: var(--dark-gray);
+            color: var(--text-white);
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        /* Header & Nav */
+        header {
+            background: linear-gradient(to bottom, rgba(0,0,0,0.8), var(--dark-gray)), url('https://wallpaperaccess.com/full/1515942.jpg') center/cover;
+            padding: 60px 20px;
+            text-align: center;
+            border-bottom: 3px solid var(--blood-red);
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            background: #000;
+            padding: 10px;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav button {
+            background: none;
+            border: 1px solid var(--blood-red);
+            color: white;
+            padding: 10px 20px;
+            margin: 5px;
+            cursor: pointer;
+            transition: 0.3s;
+            font-size: 0.9rem;
+        }
+
+        nav button.active { background: var(--blood-red); }
+
+        .container { max-width: 1100px; margin: 30px auto; padding: 0 20px; }
+        .section { display: none; }
+        .section.active { display: block; animation: fadeIn 0.5s; }
+
+        @keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+
+        /* Galeria de Perks */
+        .perk-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .perk-item {
+            background: #252525;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;
+            border: 1px solid #333;
+        }
+
+        .perk-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--blood-red);
+            margin: 0 auto 10px;
+            clip-path: polygon(50% 0%, 100% 50%, 50% 100%, 0% 50%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 0.7rem;
+        }
+
+        /* Calculadora */
+        .calc-box {
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 10px;
+            border: 2px solid var(--gen-yellow);
+            max-width: 500px;
+            margin: 20px auto;
+        }
+
+        .calc-box input, .calc-box select {
+            width: 100%;
+            padding: 10px;
+            margin: 10px 0;
+            background: #000;
+            color: var(--gen-yellow);
+            border: 1px solid var(--gen-yellow);
+        }
+
+        .res-box {
+            font-size: 1.5rem;
+            color: var(--gen-yellow);
+            text-align: center;
+            margin-top: 20px;
+            font-weight: bold;
+        }
+
+        .grid { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+        @media (max-width: 768px) { .grid { grid-template-columns: 1fr; } }
+
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>DBD META HUB 2026</h1>
+    <p>O guia definitivo para os Domínios da Entidade</p>
+</header>
+
+<nav>
+    <button onclick="showSection('builds')" id="btn-builds">Builds Meta</button>
+    <button onclick="showSection('galeria')" id="btn-galeria">Galeria de Perks</button>
+    <button onclick="showSection('calc')" id="btn-calc">Calculadora de Gens</button>
+</nav>
+
+<div class="container">
+
+    <section id="builds" class="section">
+        <div class="grid">
+            <div class="card" style="background: #1a1a1a
